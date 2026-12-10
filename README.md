@@ -255,6 +255,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 > Tools that help marketers write better content and run better campaigns.
 
+- <img src="https://adsignal.dev/favicon.svg" height="14"/> [AdSignal](https://github.com/anthonymorey/adsignal-mcp) - Discover ad-active businesses, run 3-platform Meta/Google/TikTok ad and funnel teardowns, scan 3x3 Google Maps rank grids, and verify decision-maker emails and live US mobile numbers via Streamable HTTP MCP (`https://adsignal.dev/mcp`).
 - <img src="https://cdn.simpleicons.org/analytics/4285F4" height="14"/> [Agent Mindshare](https://agentmindshare.com) - Track and monitor AI agent mindshare across platforms - measure brand visibility in AI conversations.
 - <img src="https://openstrategypartners.com/fileadmin/Bilder/logo/OSP_logo_colors_green1.png" height="14"/> [Open Strategy Partners Marketing Tools](https://github.com/open-strategy-partners/osp_marketing_tools)<sup><sup>⭐</sup></sup> - a standardized editing code system, writing guidelines, web metadata generator, and product communication framework.
 - <img src="https://cdn.simpleicons.org/fathom/9187FF" height="14"/> [Fathom Analytics](https://github.com/mackenly/mcp-fathom-analytics) - Access Fathom Analytics data and reports about your sites
@@ -485,6 +486,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 - <img src="https://www.mercadolibre.com.ar/favicon.ico" height="14" alt="MercadoLibre Logo" /> [Mercado Libre](https://mcp.mercadolibre.com/) - Mercado Libre's official MCP server, offering tools to interact with our marketplace, simplifying tasks and product integration.
 - <img src="https://shopsavvy.com/favicon.ico" height="14" alt="ShopSavvy Logo" /> **[ShopSavvy](https://github.com/shopsavvy/shopsavvy-mcp-server)**<sup><sup>⭐</sup></sup> - Complete product and pricing data solution for AI assistants. Search for products by barcode/ASIN/URL, access detailed product metadata, access comprehensive pricing data from thousands of retailers, view and track price history, and more. Published as `@shopsavvy/mcp-server`.
+- <img src="https://shopgeo.dev/favicon.svg" height="14" alt="ShopGEO Logo" /> **[ShopGEO](https://github.com/anthonymorey/shopgeo-mcp)** - Audit live ChatGPT Shopping product cards, merchant pricing, and sponsored AI ads by US state, plus parallel 4-engine AI Search citation Share-of-Voice across ChatGPT, Perplexity, Gemini, and Google AI Overviews (`https://shopgeo.dev/mcp`).
 
 <br />
 
